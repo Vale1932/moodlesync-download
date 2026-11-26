@@ -20,9 +20,10 @@ Kontakt: tschegsch@gmail.com
 - Danach erhält die App einen Moodle-Zugangsschlüssel (Token). Er bleibt **auf deinem Computer**
   (Windows: verschlüsselt und an dein Benutzerkonto gebunden; macOS: in einer Datei, die nur dein
   Benutzerkonto lesen darf) und wird **nur an deine Moodle-Seite** geschickt.
-- Die App lädt von dort deine Kurse, Kursdateien, Termine und Forumsbeiträge herunter. Zu den
-  Forumsbeiträgen gehören die Namen der Verfasser und ihre Rolle im Kurs (Dozent, Assistent,
-  Student). Die App sieht damit nur, was du in Moodle ohnehin sehen darfst.
+- Die App lädt von dort deine Kurse, Kursdateien, Termine und Forumsbeiträge herunter, auf Wunsch
+  auch die Anhänge der Forumsbeiträge. Zu den Forumsbeiträgen gehören die Namen der Verfasser und ihre
+  Rolle im Kurs (Dozent, Assistent, Student). Die App sieht damit nur, was du in Moodle ohnehin sehen
+  darfst.
 - Für diese Daten ist deine Hochschule verantwortlich. Es gelten ihre Datenschutzbestimmungen.
 
 ### 2. Lizenz
@@ -56,7 +57,14 @@ eigenen Lizenzdienst (betrieben vom Verantwortlichen, gehostet bei Cloudflare):
   Versionsnummer von GitHub. Erst wenn du «Jetzt aktualisieren» klickst, lädt sie den neuen
   Installer herunter. Dabei sieht GitHub deine IP-Adresse (siehe Datenschutzerklärung von GitHub).
 
-### 4. Download-Seite
+### 4. Bewertung im Microsoft Store (nur Store-Version)
+
+Nach einigen erfolgreichen Synchronisationen fragt die App einmal, ob du sie im Microsoft Store bewerten
+möchtest. Klickst du «Bewerten», öffnet sich der Microsoft Store. Dort gilt die Datenschutzerklärung von
+Microsoft. Die App selbst schickt dafür nichts, sie zählt nur auf deinem Computer, wie oft der Sync
+geklappt hat.
+
+### 5. Download-Seite
 
 Die Download-Seite (https://vale1932.github.io/moodlesync-download) liegt bei GitHub Pages. Beim Aufruf
 sieht GitHub deine IP-Adresse (siehe Datenschutzerklärung von GitHub). Die Seite fragt bei GitHub nach,
@@ -66,11 +74,16 @@ schicken.
 
 ## Was auf deinem Computer bleibt
 
-Einstellungen, Moodle-Token, Lizenz-Zertifikat, Protokolle und der Stand der
-Foren liegen im Ordner `.moodle-sync` in deinem Benutzerordner. Die heruntergeladenen Dateien
-liegen in dem Zielordner, den du gewählt hast. Mitteilungen nach dem täglichen Sync zeigt Windows
+Einstellungen, Moodle-Token, Lizenz-Zertifikat, Protokolle, der Stand der Foren und der Zähler für die
+Bitte um eine Bewertung liegen im Ordner `.moodle-sync` in deinem Benutzerordner. Die heruntergeladenen
+Dateien liegen in dem Zielordner, den du gewählt hast. Mitteilungen nach dem täglichen Sync zeigt Windows
 bzw. macOS lokal an. Über «Abmelden» in der App wird der Moodle-Token gelöscht. Wenn du die App
 deinstallierst und den Ordner `.moodle-sync` löschst, ist alles entfernt.
+
+**Übersicht für KI-Assistenten (auf Wunsch, standardmässig aus):** Die App legt dann im Zielordner Dateien
+namens `AGENTS.md` und `CLAUDE.md` an, die beschreiben, wo welche Kursdateien liegen. Die App schickt dabei
+nichts an KI-Dienste. Ob du einen KI-Assistenten auf deinen Ordner zugreifen lässt und welchen, entscheidest
+du selbst – dann gelten dessen Datenschutzbestimmungen.
 
 ## Deine Rechte
 
