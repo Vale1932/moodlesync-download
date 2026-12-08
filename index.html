@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Moodle Sync – nie mehr Moodle durchklicken</title>
-<meta name="description" content="Moodle Sync lädt Folien, Übungen und Skripte all deiner Moodle-Kurse automatisch auf deinen Computer – sortiert nach Semester, Kurs und Abschnitt. Für Windows und Mac, einmal kaufen, kein Abo.">
+<meta name="description" content="Moodle Sync lädt Folien, Übungen und Skripte all deiner Moodle-Kurse automatisch auf deinen Computer – sortiert nach Semester, Kurs und Abschnitt. So kann deine KI den ganzen Kurs lesen. Für Windows und Mac, einmal kaufen, kein Abo.">
 <meta name="theme-color" content="#1e66d0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#12161c" media="(prefers-color-scheme: dark)">
 <!-- Vorschau, wenn jemand den Link in WhatsApp, Teams oder Mail teilt -->
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="de_CH">
 <meta property="og:site_name" content="Moodle Sync">
 <meta property="og:title" content="Moodle Sync – nie mehr Moodle durchklicken">
-<meta property="og:description" content="Alle Folien, Übungen und Skripte deiner Moodle-Kurse automatisch auf deinem Laptop. Für Windows und Mac, einmal kaufen, kein Abo.">
+<meta property="og:description" content="Alle Folien, Übungen und Skripte deiner Moodle-Kurse automatisch auf deinem Laptop – und deine KI kennt den ganzen Kurs. Für Windows und Mac, einmal kaufen, kein Abo.">
 <meta property="og:url" content="https://vale1932.github.io/moodlesync-download/">
 <meta property="og:image" content="https://vale1932.github.io/moodlesync-download/assets/vorschau.png">
 <meta property="og:image:width" content="1200">
@@ -168,6 +168,7 @@
   .badge { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 700; color: var(--accent-text);
            background: var(--accent-soft); padding: 5px 11px; border-radius: 99px; margin-bottom: 14px; }
   .ai h2 { margin-bottom: 14px; }
+  .ai .lead b { color: var(--text); font-weight: 650; }
   .ai ol { margin: 22px 0 0; padding: 0; list-style: none; display: grid; gap: 12px; counter-reset: ai; }
   .ai ol li { counter-increment: ai; display: grid; grid-template-columns: 30px 1fr; gap: 12px; color: var(--muted); }
   .ai ol li::before { content: counter(ai); width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center;
@@ -348,10 +349,10 @@
 <main>
   <section class="wrap hero" id="start">
     <div>
-      <p class="kicker">Fürs ETH-Moodle gemacht</p>
-      <h1><span class="mark">Nie mehr</span> Moodle durchklicken.</h1>
+      <p class="kicker">Fürs ETH-Moodle · Lernen mit KI</p>
+      <h1>Frag die KI zum <span class="mark">ganzen Kurs.</span></h1>
       <p class="lead">Moodle Sync lädt Folien, Übungen und Skripte all deiner Kurse automatisch auf deinen Computer –
-        sauber sortiert nach Semester, Kurs und Abschnitt.</p>
+        sauber sortiert nach Semester, Kurs und Abschnitt. So kann deine KI den ganzen Stoff lesen.</p>
 
       <div class="buttons" id="dl-buttons">
         <a class="btn btn-primary" id="btn-win" href="https://apps.microsoft.com/detail/9NMH6G8F5XXF?hl=de-ch&amp;gl=CH">
@@ -400,49 +401,6 @@
     </div>
   </section>
 
-  <section class="soft" id="so-gehts" aria-labelledby="so-gehts-titel">
-    <div class="wrap">
-      <div class="center">
-        <p class="kicker">So einfach geht's</p>
-        <h2 id="so-gehts-titel">Einmal einrichten. Danach läuft es von selbst.</h2>
-      </div>
-      <ol class="how">
-        <li><h3>Installieren</h3><p>Unter Windows aus dem Microsoft Store, auf dem Mac per Download.</p></li>
-        <li><h3>Bei Moodle anmelden</h3><p>Ganz normal im Browser mit deinem ETH-Login. Dein Passwort sieht die App nie.</p></li>
-        <li><h3>Kurse anhaken</h3><p>Auf «Synchronisieren» klicken – mit «Täglich automatisch» kommt Neues jeden Morgen von selbst.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="wrap" id="vorteile" aria-labelledby="vorteile-titel">
-    <div class="center">
-      <p class="kicker">Was du davon hast</p>
-      <h2 id="vorteile-titel">Mehr Zeit zum Lernen. Weniger Klicken.</h2>
-    </div>
-    <div class="features">
-      <div class="card feature">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/><path d="M12 11v5m-2.5-2.5L12 16l2.5-2.5"/></svg></div>
-        <div><h3>Alles an einem Ort</h3><p>Dateien, Textseiten und Forumsbeiträge landen in einem Ordner auf deinem Computer –
-          geordnet wie in Moodle. Auch offline, im Zug oder in der Bibliothek.</p></div>
-      </div>
-      <div class="card feature">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-        <div><h3>Jeden Morgen von selbst</h3><p>Mit «Täglich automatisch» holt die App neue Dateien und sagt dir in einer
-          Mitteilung, was dazugekommen ist – inklusive neuer Ankündigungen.</p></div>
-      </div>
-      <div class="card feature">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4m8-4v4"/></svg></div>
-        <div><h3>Keine Abgabe verpassen</h3><p>Abgabetermine aller Kurse stehen gesammelt in einer Datei, wichtige Links
-          aus den Kursen ebenso.</p></div>
-      </div>
-      <div class="card feature">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
-        <div><h3>Deine Notizen sind sicher</h3><p>Dateien, die du bearbeitet hast, werden nie überschrieben. Umbenennen,
-          verschieben oder löschen – die App merkt es sich.</p></div>
-      </div>
-    </div>
-  </section>
-
   <section class="soft" id="ki" aria-labelledby="ki-titel">
     <div class="wrap ai">
       <div>
@@ -450,11 +408,13 @@
           <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 2.5c.4 3.9 2.6 6.1 6.5 6.5-3.9.4-6.1 2.6-6.5 6.5-.4-3.9-2.6-6.1-6.5-6.5 3.9-.4 6.1-2.6 6.5-6.5Z"/><path d="M18 13c.25 2.4 1.6 3.75 4 4-2.4.25-3.75 1.6-4 4-.25-2.4-1.6-3.75-4-4 2.4-.25 3.75-1.6 4-4Z"/></svg>
           Mit KI lernen</span>
         <h2 id="ki-titel">Deine KI kennt den ganzen Kurs.</h2>
-        <p class="lead">Weil alle Unterlagen als Dateien auf deinem Computer liegen, kann ein KI-Assistent direkt damit
-          arbeiten – statt dass du jedes PDF einzeln hochlädst.</p>
+        <p class="lead">Eine KI kommt nicht in dein Moodle. <b>Moodle Sync bringt den ganzen Kurs zu ihr:</b> Weil alle
+          Unterlagen als Dateien auf deinem Computer liegen, kann ein KI-Assistent direkt damit arbeiten – statt dass
+          du jedes PDF einzeln hochlädst.</p>
         <ol>
           <li><span><b>Moodle Sync</b> legt alle Folien, Übungen und Skripte in einen Ordner.</span></li>
-          <li><span><b>Ordner verbinden</b>, zum Beispiel mit Claude Cowork.</span></li>
+          <li><span><b>Ordner verbinden</b>, zum Beispiel mit Claude Cowork. Mit dem Schalter «Übersicht für
+            KI-Assistenten» weiss die KI sofort, wo was liegt.</span></li>
           <li><span><b>Fragen stellen</b> zum ganzen Stoff – Zusammenfassungen, Prüfungsfragen, Erklärungen.</span></li>
         </ol>
       </div>
@@ -478,6 +438,52 @@
       </div>
     </div>
   </section>
+
+  <section id="so-gehts" aria-labelledby="so-gehts-titel">
+    <div class="wrap">
+      <div class="center">
+        <p class="kicker">So einfach geht's</p>
+        <h2 id="so-gehts-titel">Einmal einrichten. Danach läuft es von selbst.</h2>
+      </div>
+      <ol class="how">
+        <li><h3>Installieren</h3><p>Unter Windows aus dem Microsoft Store, auf dem Mac per Download.</p></li>
+        <li><h3>Bei Moodle anmelden</h3><p>Ganz normal im Browser mit deinem ETH-Login. Dein Passwort sieht die App nie.</p></li>
+        <li><h3>Kurse anhaken</h3><p>Auf «Synchronisieren» klicken – mit «Täglich automatisch» kommt Neues jeden Morgen von selbst.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="soft" id="vorteile" aria-labelledby="vorteile-titel">
+    <div class="wrap">
+      <div class="center">
+        <p class="kicker">Was du davon hast</p>
+        <h2 id="vorteile-titel">Mehr Zeit zum Lernen. Weniger Klicken.</h2>
+      </div>
+      <div class="features">
+        <div class="card feature">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/><path d="M12 11v5m-2.5-2.5L12 16l2.5-2.5"/></svg></div>
+          <div><h3>Alles an einem Ort</h3><p>Dateien, Textseiten und Forumsbeiträge landen in einem Ordner auf deinem Computer –
+            geordnet wie in Moodle. Auch offline, im Zug oder in der Bibliothek.</p></div>
+        </div>
+        <div class="card feature">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+          <div><h3>Jeden Morgen von selbst</h3><p>Mit «Täglich automatisch» holt die App neue Dateien und sagt dir in einer
+            Mitteilung, was dazugekommen ist – inklusive neuer Ankündigungen.</p></div>
+        </div>
+        <div class="card feature">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4m8-4v4"/></svg></div>
+          <div><h3>Keine Abgabe verpassen</h3><p>Abgabetermine aller Kurse stehen gesammelt in einer Datei, wichtige Links
+            aus den Kursen ebenso.</p></div>
+        </div>
+        <div class="card feature">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div><h3>Deine Notizen sind sicher</h3><p>Dateien, die du bearbeitet hast, werden nie überschrieben. Umbenennen,
+            verschieben oder löschen – die App merkt es sich.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
 
   <section class="wrap" id="preis" aria-labelledby="preis-titel">
     <div class="pricing">
