@@ -750,6 +750,17 @@
       });
     }
 
+    // Über einen Fachverein gekommen (?fv=amiv): Store-Links mit Kampagnen-Kennung, damit das Partner Center
+    // Aufrufe und Käufe pro Fachverein zählt; im Mac-Mail steht der Fachverein im Betreff.
+    var fv = (new URLSearchParams(location.search).get("fv") || "").toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 20);
+    if (fv) {
+      document.querySelectorAll('a[href*="9NMH6G8F5XXF"]').forEach(function (a) {
+        a.href += (a.href.indexOf("?") < 0 ? "?" : "&") + "cid=fv-" + fv;
+      });
+      var mf = document.getElementById("mail-lizenz");
+      if (mf) mf.href = mf.href.replace("Moodle%20Sync%20(Mac)", "Moodle%20Sync%20(Mac)%20%E2%80%93%20" + fv.toUpperCase());
+    }
+
     var guide = document.getElementById("mac-anleitung");
     if (os === "mobile") {
       var dl = document.getElementById("dl-buttons"), pbox = document.querySelector(".phone-box");
