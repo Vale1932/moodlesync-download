@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Moodle Sync – nie mehr Moodle durchklicken</title>
-<meta name="description" content="Moodle Sync lädt Folien, Übungen und Skripte all deiner Moodle-Kurse automatisch auf deinen Computer – sortiert nach Semester, Kurs und Abschnitt. So kann deine KI den ganzen Kurs lesen. Für Windows und Mac, einmal kaufen, kein Abo.">
+<meta name="description" content="Moodle Sync lädt Folien, Übungen und Skripte all deiner Moodle-Kurse automatisch auf deinen Computer – sortiert nach Semester, Kurs und Abschnitt. So kann deine KI den ganzen Kurs lesen. Für Windows und Mac, einmal kaufen.">
 <meta name="theme-color" content="#1e66d0" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#12161c" media="(prefers-color-scheme: dark)">
 <!-- Vorschau, wenn jemand den Link in WhatsApp, Teams oder Mail teilt -->
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="de_CH">
 <meta property="og:site_name" content="Moodle Sync">
 <meta property="og:title" content="Moodle Sync – nie mehr Moodle durchklicken">
-<meta property="og:description" content="Alle Folien, Übungen und Skripte deiner Moodle-Kurse automatisch auf deinem Laptop – und deine KI kennt den ganzen Kurs. Für Windows und Mac, einmal kaufen, kein Abo.">
+<meta property="og:description" content="Alle Folien, Übungen und Skripte deiner Moodle-Kurse automatisch auf deinem Laptop – und deine KI kennt den ganzen Kurs. Für Windows und Mac, einmal kaufen.">
 <meta property="og:url" content="https://vale1932.github.io/moodlesync-download/">
 <meta property="og:image" content="https://vale1932.github.io/moodlesync-download/assets/vorschau.png">
 <meta property="og:image:width" content="1200">
@@ -174,6 +174,9 @@
   .ai ol li::before { content: counter(ai); width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center;
                       background: var(--accent-soft); color: var(--accent-text); font-weight: 750; font-size: 15px; }
   .ai ol b { color: var(--text); }
+  .ai-hint { margin-top: 22px; padding: 12px 16px; border-left: 3px solid var(--accent); border-radius: 10px;
+             background: var(--card); color: var(--muted); font-size: 15px; line-height: 1.45; }
+  .ai-hint b { color: var(--text); font-weight: 650; }
   .chat { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px; box-shadow: var(--shadow);
           display: grid; gap: 12px; font-size: 15px; }
   .chat-top { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); padding-bottom: 12px;
@@ -386,7 +389,7 @@
 
       <ul class="facts">
         <li class="promo">Bis 31.12. nur CHF 2.50 statt 5</li>
-        <li class="regular">CHF 5 einmalig, kein Abo</li>
+        <li class="regular">CHF 5, einmal zahlen</li>
         <li>Windows 10/11 und Mac</li>
         <li>Dein Passwort sieht die App nie</li>
       </ul>
@@ -417,6 +420,7 @@
             KI-Assistenten» weiss die KI sofort, wo was liegt.</span></li>
           <li><span><b>Fragen stellen</b> zum ganzen Stoff – Zusammenfassungen, Prüfungsfragen, Erklärungen.</span></li>
         </ol>
+        <p class="ai-hint"><b>Moodle Sync ist keine KI:</b> Es bringt deine Unterlagen zu der KI, die du schon nutzt.</p>
       </div>
       <div>
         <div class="chat" aria-label="Beispiel eines Gesprächs mit einem KI-Assistenten">
