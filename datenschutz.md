@@ -1,6 +1,6 @@
 # Datenschutzerklärung – Sync for Moodle (Moodle Sync)
 
-Stand: 18. November 2026
+Stand: 22. Dezember 2026
 
 Diese Erklärung gilt für die App «Sync for Moodle» aus dem Microsoft Store und für «Moodle Sync»
 (Installer für Windows und macOS). Kurz gesagt: **Deine Moodle-Dateien und deine Anmeldung bleiben
@@ -9,7 +9,8 @@ verkauft keine Daten.
 
 ## Verantwortlich
 
-Valentin V., VLTN Apps, Zürich, Schweiz
+Valentin, VLTN Apps, Zürich, Schweiz
+
 Kontakt: tschegsch@gmail.com
 
 ## Welche Daten wohin gehen
@@ -41,10 +42,11 @@ eigenen Lizenzdienst (betrieben vom Verantwortlichen, gehostet bei Cloudflare):
 - **Etwa alle 14 Tage** fragt die App kurz nach, ob die Lizenz noch gültig ist. Dabei schickt sie
   die Lizenznummer (kurze Kennung) und die Gerätekennung.
 - Gespeichert werden: ein Hashwert des Schlüssels (nicht der Schlüssel selbst), der Name, unter dem
-  die Lizenz ausgestellt wurde, die Gerätekennung sowie die Zeitpunkte von Ausstellung und
-  Aktivierung.
+  die Lizenz ausgestellt wurde, eine kurze Notiz (z. B. ob die Lizenz bezahlt oder gratis ist), die
+  Gerätekennung sowie die Zeitpunkte von Ausstellung und Aktivierung.
 - Zum Schutz vor Missbrauch wird die **IP-Adresse** zusammen mit der Zahl der Anfragen pro Stunde
-  gespeichert und nach spätestens 2 Stunden gelöscht. Cloudflare verarbeitet als Hoster technisch
+  gespeichert. Einträge, die älter als etwa 2 Stunden sind, löscht der Dienst bei der nächsten Anfrage.
+  Cloudflare verarbeitet als Hoster technisch
   ebenfalls die IP-Adresse (siehe Datenschutzerklärung von Cloudflare). Die Server können
   ausserhalb der Schweiz liegen.
 - Die Lizenzdaten bleiben gespeichert, solange die Lizenz besteht. Auf Wunsch lösche ich sie.
@@ -67,10 +69,24 @@ geklappt hat.
 ### 5. Download-Seite
 
 Die Download-Seite (https://vale1932.github.io/moodlesync-download) liegt bei GitHub Pages. Beim Aufruf
-sieht GitHub deine IP-Adresse (siehe Datenschutzerklärung von GitHub). Die Seite fragt bei GitHub nach,
-welche Mac-Version die neuste ist. Sie setzt keine Cookies und enthält keine Werbung und kein Tracking.
-Schreibst du mir über «Lizenz anfragen» eine E-Mail, verwende ich deine Angaben nur, um dir die Lizenz zu
-schicken.
+sieht GitHub deine IP-Adresse (siehe Datenschutzerklärung von GitHub). Öffnest du die Mac-Anleitung, fragt die
+Seite bei GitHub nach, welche Mac-Version die neuste ist. Sie setzt keine Cookies und enthält keine Werbung und
+kein Tracking.
+
+Kommst du über den Link eines Fachvereins, steht dessen Kürzel in der Adresse. Die Seite gibt es an den Microsoft
+Store weiter und schreibt es in den Betreff der Lizenz-Anfrage. So weiss ich, über
+welchen Fachverein wie viele Käufe kamen. Wer im Store gekauft hat, sehe ich nicht.
+
+### 6. E-Mails und Bezahlung
+
+Schreibst du mir eine E-Mail, zum Beispiel über «Lizenz anfragen», verwende ich deine Angaben, um dir zu antworten,
+die Lizenz auszustellen und die Bezahlung zuzuordnen. Einige Tage nach dem Versand einer Lizenz frage ich einmal
+per E-Mail nach, ob alles klappt und dir die App gefällt.
+
+Das Postfach liegt bei Gmail (Google). Beim Lesen, Beantworten und Ausstellen der Lizenz hilft mir ein
+KI-Assistent (Claude von Anthropic), der die E-Mails dafür verarbeitet. Beide Anbieter können Daten ausserhalb
+der Schweiz verarbeiten, insbesondere in den USA. Bezahlst du mit TWINT, sehe ich die Angaben, die TWINT mir zur
+Zahlung anzeigt.
 
 ## Was auf deinem Computer bleibt
 

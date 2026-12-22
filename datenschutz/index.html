@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<!-- Nicht von Hand ändern: gebaut aus docs/datenschutz.md mit tools/datenschutzseite.py -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Datenschutz – Moodle Sync</title>
+<meta name="description" content="Welche Daten Moodle Sync wohin schickt – und was auf deinem Computer bleibt.">
+<link rel="canonical" href="https://vale1932.github.io/moodlesync-download/datenschutz/">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/basis.css?v=2026-12-22">
+<link rel="stylesheet" href="datenschutz.css?v=2026-12-22">
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="../"><img src="../assets/icon.png" alt="" width="34" height="34">Moodle Sync</a>
+</header>
+<main class="wrap">
+<h1>Datenschutzerklärung – Sync for Moodle (Moodle Sync)</h1>
+<p>Stand: 22. Dezember 2026</p>
+<p>Diese Erklärung gilt für die App «Sync for Moodle» aus dem Microsoft Store und für «Moodle Sync» (Installer für Windows und macOS). Kurz gesagt: <strong>Deine Moodle-Dateien und deine Anmeldung bleiben auf deinem Computer.</strong> Die App enthält keine Werbung, keine Analyse- oder Tracking-Dienste und verkauft keine Daten.</p>
+<h2>Verantwortlich</h2>
+<p>Valentin, VLTN Apps, Zürich, Schweiz</p>
+<p>Kontakt: <a href="mailto:tschegsch@gmail.com">tschegsch@gmail.com</a></p>
+<h2>Welche Daten wohin gehen</h2>
+<h3>1. Deine Moodle-Seite (z. B. Moodle der ETH Zürich)</h3>
+<ul>
+  <li>Du meldest dich im Browser direkt bei deiner Hochschule an. Dein Passwort sieht die App nie.</li>
+  <li>Danach erhält die App einen Moodle-Zugangsschlüssel (Token). Er bleibt <strong>auf deinem Computer</strong> (Windows: verschlüsselt und an dein Benutzerkonto gebunden; macOS: in einer Datei, die nur dein Benutzerkonto lesen darf) und wird <strong>nur an deine Moodle-Seite</strong> geschickt.</li>
+  <li>Die App lädt von dort deine Kurse, Kursdateien, Termine und Forumsbeiträge herunter, auf Wunsch auch die Anhänge der Forumsbeiträge. Zu den Forumsbeiträgen gehören die Namen der Verfasser und ihre Rolle im Kurs (Dozent, Assistent, Student). Die App sieht damit nur, was du in Moodle ohnehin sehen darfst.</li>
+  <li>Für diese Daten ist deine Hochschule verantwortlich. Es gelten ihre Datenschutzbestimmungen.</li>
+</ul>
+<h3>2. Lizenz</h3>
+<p><strong>Store-Version:</strong> Du kaufst die App im Microsoft Store. Den Kauf wickelt Microsoft ab, es gilt die Datenschutzerklärung von Microsoft. Ich erhalte dabei keine Zahlungsdaten. Die Store-Version nutzt den Lizenzdienst nicht.</p>
+<p><strong>Installer-Version (Windows und macOS):</strong> Sie braucht einen Lizenzschlüssel und nutzt dafür einen eigenen Lizenzdienst (betrieben vom Verantwortlichen, gehostet bei Cloudflare):</p>
+<ul>
+  <li><strong>Beim Aktivieren</strong> schickt die App den Lizenzschlüssel und eine <strong>Gerätekennung</strong>. Die Gerätekennung ist ein nicht umkehrbarer Hashwert (SHA-256) der Windows- bzw. Mac-Gerätenummer, die Gerätenummer selbst wird nie übertragen. So funktioniert ein Schlüssel nur auf einem Gerät.</li>
+  <li><strong>Etwa alle 14 Tage</strong> fragt die App kurz nach, ob die Lizenz noch gültig ist. Dabei schickt sie die Lizenznummer (kurze Kennung) und die Gerätekennung.</li>
+  <li>Gespeichert werden: ein Hashwert des Schlüssels (nicht der Schlüssel selbst), der Name, unter dem die Lizenz ausgestellt wurde, eine kurze Notiz (z. B. ob die Lizenz bezahlt oder gratis ist), die Gerätekennung sowie die Zeitpunkte von Ausstellung und Aktivierung.</li>
+  <li>Zum Schutz vor Missbrauch wird die <strong>IP-Adresse</strong> zusammen mit der Zahl der Anfragen pro Stunde gespeichert. Einträge, die älter als etwa 2 Stunden sind, löscht der Dienst bei der nächsten Anfrage. Cloudflare verarbeitet als Hoster technisch ebenfalls die IP-Adresse (siehe Datenschutzerklärung von Cloudflare). Die Server können ausserhalb der Schweiz liegen.</li>
+  <li>Die Lizenzdaten bleiben gespeichert, solange die Lizenz besteht. Auf Wunsch lösche ich sie.</li>
+</ul>
+<h3>3. Updates</h3>
+<ul>
+  <li><strong>Store-Version:</strong> Updates kommen über den Microsoft Store. Es gilt die Datenschutzerklärung von Microsoft.</li>
+  <li><strong>Installer-Version:</strong> Höchstens einmal pro Tag lädt die App eine kleine Datei mit der neusten Versionsnummer von GitHub. Erst wenn du «Jetzt aktualisieren» klickst, lädt sie den neuen Installer herunter. Dabei sieht GitHub deine IP-Adresse (siehe Datenschutzerklärung von GitHub).</li>
+</ul>
+<h3>4. Bewertung im Microsoft Store (nur Store-Version)</h3>
+<p>Nach einigen erfolgreichen Synchronisationen fragt die App einmal, ob du sie im Microsoft Store bewerten möchtest. Klickst du «Bewerten», öffnet sich der Microsoft Store. Dort gilt die Datenschutzerklärung von Microsoft. Die App selbst schickt dafür nichts, sie zählt nur auf deinem Computer, wie oft der Sync geklappt hat.</p>
+<h3>5. Download-Seite</h3>
+<p>Die Download-Seite (<a href="https://vale1932.github.io/moodlesync-download">https://vale1932.github.io/moodlesync-download</a>) liegt bei GitHub Pages. Beim Aufruf sieht GitHub deine IP-Adresse (siehe Datenschutzerklärung von GitHub). Öffnest du die Mac-Anleitung, fragt die Seite bei GitHub nach, welche Mac-Version die neuste ist. Sie setzt keine Cookies und enthält keine Werbung und kein Tracking.</p>
+<p>Kommst du über den Link eines Fachvereins, steht dessen Kürzel in der Adresse. Die Seite gibt es an den Microsoft Store weiter und schreibt es in den Betreff der Lizenz-Anfrage. So weiss ich, über welchen Fachverein wie viele Käufe kamen. Wer im Store gekauft hat, sehe ich nicht.</p>
+<h3>6. E-Mails und Bezahlung</h3>
+<p>Schreibst du mir eine E-Mail, zum Beispiel über «Lizenz anfragen», verwende ich deine Angaben, um dir zu antworten, die Lizenz auszustellen und die Bezahlung zuzuordnen. Einige Tage nach dem Versand einer Lizenz frage ich einmal per E-Mail nach, ob alles klappt und dir die App gefällt.</p>
+<p>Das Postfach liegt bei Gmail (Google). Beim Lesen, Beantworten und Ausstellen der Lizenz hilft mir ein KI-Assistent (Claude von Anthropic), der die E-Mails dafür verarbeitet. Beide Anbieter können Daten ausserhalb der Schweiz verarbeiten, insbesondere in den USA. Bezahlst du mit TWINT, sehe ich die Angaben, die TWINT mir zur Zahlung anzeigt.</p>
+<h2>Was auf deinem Computer bleibt</h2>
+<p>Einstellungen, Moodle-Token, Lizenz-Zertifikat, Protokolle, der Stand der Foren und der Zähler für die Bitte um eine Bewertung liegen im Ordner <code>.moodle-sync</code> in deinem Benutzerordner. Die heruntergeladenen Dateien liegen in dem Zielordner, den du gewählt hast. Mitteilungen nach dem täglichen Sync zeigt Windows bzw. macOS lokal an. Über «Abmelden» in der App wird der Moodle-Token gelöscht. Wenn du die App deinstallierst und den Ordner <code>.moodle-sync</code> löschst, ist alles entfernt.</p>
+<p><strong>Übersicht für KI-Assistenten (auf Wunsch, standardmässig aus):</strong> Die App legt dann im Zielordner Dateien namens <code>AGENTS.md</code> und <code>CLAUDE.md</code> an, die beschreiben, wo welche Kursdateien liegen. Die App schickt dabei nichts an KI-Dienste. Ob du einen KI-Assistenten auf deinen Ordner zugreifen lässt und welchen, entscheidest du selbst – dann gelten dessen Datenschutzbestimmungen.</p>
+<h2>Deine Rechte</h2>
+<p>Du kannst jederzeit Auskunft über die zu deiner Lizenz gespeicherten Daten verlangen. Du kannst sie auch berichtigen oder löschen lassen. Melde dich dafür unter <a href="mailto:tschegsch@gmail.com">tschegsch@gmail.com</a>. Für Daten in Moodle wende dich an deine Hochschule.</p>
+<h2>Änderungen</h2>
+<p>Ändert sich etwas an dieser Erklärung, steht die neue Fassung an dieser Stelle, mit neuem Datum.</p>
+</main>
+<footer class="wrap"><a href="../">← Zur Startseite</a></footer>
+</body>
+</html>

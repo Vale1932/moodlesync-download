@@ -1,0 +1,12 @@
+/* Datenschutzseite: gut lesbarer Text. Farben und Grundgerüst: ../assets/basis.css */
+.wrap { max-width: 760px; }
+header { padding-top: 16px; padding-bottom: 16px; }
+main { padding-top: 24px; padding-bottom: 32px; overflow-wrap: anywhere; }
+h1 { font-size: clamp(28px, 5vw, 38px); margin-bottom: 16px; }
+h2 { font-size: 25px; margin: 44px 0 12px; }
+h3 { font-size: 19px; margin: 28px 0 8px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 8px; }
+code { font-size: .92em; padding: 1px 6px; border-radius: 6px; background: var(--accent-soft); }
+footer { padding-top: 24px; padding-bottom: 48px; }
