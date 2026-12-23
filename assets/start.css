@@ -29,6 +29,10 @@ h2 { font-size: clamp(27px, 4.2vw, 38px); }
 .was { font-size: .42em; font-weight: 500; color: var(--muted); letter-spacing: 0; }
 .was s { text-decoration-thickness: 2px; }
 
+/* Hinweis auf die englische Seite */
+.lang-bar { background: var(--accent-soft); text-align: center; font-size: 15px; padding: 9px 16px; line-height: 1.35; }
+.lang-bar a { font-weight: 650; white-space: nowrap; }
+
 /* Kopf */
 header { padding-top: 16px; padding-bottom: 16px; }
 header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
@@ -164,6 +168,25 @@ header .wrap { display: flex; align-items: center; justify-content: space-betwee
             display: grid; place-items: center; }
 .plan .os svg { width: 24px; height: 24px; }
 
+/* Bewertungen */
+#stimmen { padding-bottom: 0; }
+.voices { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 32px; }
+.voice { margin: 0; text-align: center; }
+.stars { color: #d98a00; font-size: 20px; letter-spacing: .12em; line-height: 1; }
+@media (prefers-color-scheme: dark) { .stars { color: var(--gold); } }
+.voice blockquote { margin: 14px 0 10px; font-size: 20px; font-weight: 650; line-height: 1.35; }
+.voice figcaption { font-size: 14px; color: var(--muted); }
+
+/* Weitersagen */
+#weitersagen { padding-top: 0; padding-bottom: 0; }
+.share-card { display: flex; align-items: center; justify-content: space-between; gap: 24px; background: var(--accent-soft);
+              border-color: transparent; padding: 28px 32px; }
+.share-card h2 { font-size: 24px; }
+.share-card p { margin-top: 8px; color: var(--muted); }
+.share-card .btn { flex: none; }
+.share-card .tip-ok { color: var(--good); font-weight: 650; }
+.tip-ok:empty { display: none; }
+
 /* Mac-Anleitung */
 .platform-head { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
 .platform-head svg { width: 34px; height: 34px; color: var(--text); flex: none; }
@@ -257,12 +280,17 @@ footer a { color: var(--muted); display: inline-block; padding: 4px 0; }
   .how, .features { grid-template-columns: 1fr; }
   .shot { max-width: 520px; }
   .toast { left: 12px; bottom: -18px; }
-  .nav a:not(.btn) { display: none; }
+  .nav a:not(.btn):not(.lang) { display: none; }
+  .share-card { flex-direction: column; align-items: flex-start; }
   section { padding-top: 48px; padding-bottom: 48px; }
 }
 @media (max-width: 520px) {
   body { font-size: 16px; }
   .lead { font-size: 17.5px; }
+  header .wrap { gap: 10px; }
+  .brand { white-space: nowrap; font-size: 18px; }
+  .nav { gap: 12px; font-size: 14px; }
+  .nav .btn { padding: 8px 12px; font-size: 14px; }
   .hero { padding-top: 12px; padding-bottom: 44px; }
   .hero .buttons .btn { width: 100%; }
   .shot { padding: 14px; border-radius: 18px; }
@@ -271,6 +299,8 @@ footer a { color: var(--muted); display: inline-block; padding: 4px 0; }
   .how li { padding: 20px 18px 18px; display: grid; grid-template-columns: 40px 1fr; gap: 0 14px; }
   .how li::before { margin: 0; grid-row: span 2; }
   .card { padding: 20px; }
+  .voices { grid-template-columns: 1fr; }
+  .share-card .btn { width: 100%; justify-content: center; }
   .plan .btn { width: 100%; justify-content: center; }
   details.guide > summary { padding: 16px 18px; }
   .guide-body { padding: 4px 14px 16px; }
@@ -280,4 +310,8 @@ footer a { color: var(--muted); display: inline-block; padding: 4px 0; }
   .mac-dialog { width: 100%; }
   .final { padding: 40px 20px; border-radius: 22px; }
   .final .btn { width: 100%; justify-content: center; }
+}
+/* Sehr schmale Handys: Name und Sprachlink brauchen den Platz, «Herunterladen» steht direkt darunter */
+@media (max-width: 360px) {
+  .nav .btn { display: none; }
 }

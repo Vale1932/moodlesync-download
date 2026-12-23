@@ -30,7 +30,10 @@
   }
   // Link zur Download-Seite mit Kennung, damit Käufe über diesen Fachverein im Partner Center zählen
   var slug = (fv || kw).toLowerCase().replace(/[^a-z0-9]/g, "").slice(0, 20);
-  if (slug) fill("[data-site]", SITE + "/?fv=" + slug);
+  if (slug) {
+    fill("[data-site]", SITE + "/?fv=" + slug);
+    fill('[data-site="en"]', SITE + "/en/?fv=" + slug);
+  }
 
   // Reiter: Klick oder Pfeiltasten
   var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab"));

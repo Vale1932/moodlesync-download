@@ -73,9 +73,10 @@ sieht GitHub deine IP-Adresse (siehe Datenschutzerklärung von GitHub). Öffnest
 Seite bei GitHub nach, welche Mac-Version die neuste ist. Sie setzt keine Cookies und enthält keine Werbung und
 kein Tracking.
 
-Kommst du über den Link eines Fachvereins, steht dessen Kürzel in der Adresse. Die Seite gibt es an den Microsoft
-Store weiter und schreibt es in den Betreff der Lizenz-Anfrage. So weiss ich, über
-welchen Fachverein wie viele Käufe kamen. Wer im Store gekauft hat, sehe ich nicht.
+Die Links zum Microsoft Store enthalten eine Kennung, die sagt, dass du von dieser Seite kommst. Steht in der Adresse
+ein Kürzel, zum Beispiel eines Fachvereins oder «flyer» beim QR-Code auf dem Flyer, gibt die Seite stattdessen dieses
+weiter und schreibt es in den Betreff der Lizenz-Anfrage. So weiss ich, über welchen Weg wie viele Käufe kamen. Wer im
+Store gekauft hat, sehe ich nicht.
 
 ### 6. E-Mails und Bezahlung
 
